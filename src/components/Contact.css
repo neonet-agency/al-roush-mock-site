@@ -1,0 +1,146 @@
+.contact {
+  background: linear-gradient(180deg, #F8FAFC 0%, #E5E7EB 100%);
+  padding: 6rem 1rem;
+}
+
+.contact-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  padding: 0 1rem;
+}
+
+.contact-card {
+  background: white;
+  border-radius: 20px;
+  padding: 1.75rem 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  border: 1px solid #E5E7EB;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.contact.rtl .contact-card {
+  flex-direction: row-reverse;
+}
+
+.contact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.contact-card:hover .card-arrow {
+  transform: translateX(5px);
+}
+
+.contact.rtl .contact-card:hover .card-arrow {
+  transform: translateX(-5px);
+}
+
+.card-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.card-icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+.phone-card .card-icon {
+  background: linear-gradient(135deg, #00A3E0 0%, #0077B6 100%);
+  color: white;
+}
+
+.whatsapp-card .card-icon {
+  background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+  color: white;
+}
+
+.email-card .card-icon {
+  background: linear-gradient(135deg, #6B21A8 0%, #4C1D95 100%);
+  color: white;
+}
+
+.location-card .card-icon {
+  background: linear-gradient(135deg, #1F2937 0%, #374151 100%);
+  color: white;
+}
+
+.card-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.contact.rtl .card-content {
+  text-align: right;
+}
+
+.card-label {
+  font-size: 0.85rem;
+  color: #6B7280;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.card-value {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1F2937;
+}
+
+.card-arrow {
+  color: #6B7280;
+  transition: transform 0.3s ease;
+}
+
+.card-arrow svg {
+  width: 24px;
+  height: 24px;
+}
+
+.location-card {
+  cursor: default;
+}
+
+.location-card:hover .card-arrow {
+  transform: none;
+}
+
+@media (max-width: 600px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+
+  .contact-card {
+    padding: 1.5rem;
+  }
+
+  .card-icon {
+    width: 50px;
+    height: 50px;
+  }
+
+  .card-icon svg {
+    width: 24px;
+    height: 24px;
+  }
+}

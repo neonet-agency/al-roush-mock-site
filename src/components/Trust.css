@@ -1,0 +1,52 @@
+.trust {
+  background: linear-gradient(180deg, rgba(15, 52, 96, 1) 0%, #F8FAFC 100%);
+  padding: 3rem 1rem;
+}
+
+.trust-container {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.trust-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 1) 100%);
+  padding: 2rem 3rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.trust.rtl .trust-badge {
+  flex-direction: row-reverse;
+}
+
+.trust-badge:hover {
+  transform: translateY(-5px);
+}
+
+.carrier-logo svg {
+  width: 120px;
+  height: auto;
+}
+
+.trust-text {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1F2937;
+}
+
+@media (max-width: 600px) {
+  .trust-badge {
+    flex-direction: column !important;
+    gap: 1rem;
+    padding: 1.5rem;
+  }
+
+  .trust-text {
+    font-size: 1rem;
+  }
+}
