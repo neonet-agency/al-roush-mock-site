@@ -59,7 +59,7 @@ const Header = () => {
               <span className={`hamburger ${isMobileMenuOpen ? 'open' : ''}`}></span>
             </button>
             <div className="logo-placeholder">
-              
+              <h1> LOGO </h1>
             </div>
           </>
         ) : (
