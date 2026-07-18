@@ -20,7 +20,7 @@ const Footer = () => {
         <div className="footer-grid">
           <div className="footer-brand">
             <div className="footer-logo">
-              <img src="/logo.svg" alt="Al-Roush Logo" style={{ height: "60px" }}/>
+              <img src="/logo.svg" alt="Company Logo" style={{ height: "60px" }}/>
             </div>
             <p className="footer-tagline">
               {language === 'ar'
@@ -44,18 +44,18 @@ const Footer = () => {
             <h3 className="footer-title">{t.contactInfo}</h3>
             <ul className="footer-contact">
               <li>
-                <a href="tel:0501515306">050 1515 306</a>
+                <a href="tel:1234567890">050 1515 306</a>
               </li>
               <li>
-                <a href="https://wa.me/966549753062" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/1234567890" target="_blank" rel="noopener noreferrer">
                   054 9753 062 (WhatsApp)
                 </a>
               </li>
               <li>
-                <a href="mailto:alroushc@gmail.com">alroushc@gmail.com</a>
+                <a href="mailto:company@gmail.com">company@gmail.com</a>
               </li>
               <li>
-                <span>{language === 'ar' ? 'تبوك - مروج الأمير، السعودية' : 'Tabuk - Muruj Al-Amir, Saudi Arabia'}</span>
+                <span>{language === 'ar' ? 'Saudi Arabia' : 'Saudi Arabia'}</span>
               </li>
             </ul>
           </div>

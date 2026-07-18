@@ -59,13 +59,13 @@ const Header = () => {
               <span className={`hamburger ${isMobileMenuOpen ? 'open' : ''}`}></span>
             </button>
             <div className="logo-placeholder">
-              <img  src="/logo.svg"  alt="Al-Roush Logo"  style={{ height: "60px" }} />
+              
             </div>
           </>
         ) : (
           <>
             <div className="logo-placeholder">
-              <img src="/logo.svg" alt="Al-Roush Logo" style={{ height: "60px" }}/>
+              <h1> LOGO </h1>
             </div>
             <button
               className="mobile-menu-btn"

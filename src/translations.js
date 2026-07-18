@@ -12,7 +12,7 @@ export const translations = {
 
     // Hero
     hero: {
-      title: 'الروش لأعمال التكييف',
+      title: ' لأعمال التكييف',
       subtitle: 'تنفيذ أعمال التكييف المركزي',
       tagline: 'متخصصون بأعمال المشاريع الفندقية - والفلل السكنية - والأعمال التجارية',
       callNow: 'اتصل الآن',
@@ -103,7 +103,7 @@ export const translations = {
       quickLinks: 'روابط سريعة',
       contactInfo: 'معلومات التواصل',
       followUs: 'تابعنا',
-      copyright: '© 2024 الروش لأعمال التكييف. جميع الحقوق محفوظة.'
+      copyright: '© 2024 Company for Air Conditioning Works. All rights reserved.'
     }
   },
 
@@ -120,7 +120,7 @@ export const translations = {
 
     // Hero
     hero: {
-      title: 'Al-Roush for Air Conditioning Works',
+      title: 'Company for Air Conditioning Works',
       subtitle: 'Execution of Central Air Conditioning Works',
       tagline: 'Specialized in hotel projects, residential villas, and commercial works.',
       callNow: 'Call Now',
@@ -180,7 +180,7 @@ export const translations = {
         },
         {
           name: 'Sara Al-Khalidi',
-          text: 'Worked with Al-Roush on my villa project, the result exceeded expectations. Highly recommended.',
+          text: 'Worked with the company on my villa project, the result exceeded expectations. Highly recommended.',
           date: '1 month ago'
         },
         {
@@ -202,7 +202,7 @@ export const translations = {
       phone1: 'Call Now',
       phone2: 'WhatsApp',
       email: 'Email Us',
-      location: 'Tabuk - Muruj Al-Amir, Saudi Arabia',
+      location: 'Saudi Arabia',
       clickToCall: 'Click to Call'
     },
 
@@ -211,7 +211,7 @@ export const translations = {
       quickLinks: 'Quick Links',
       contactInfo: 'Contact Info',
       followUs: 'Follow Us',
-      copyright: '© 2024 Al-Roush for Air Conditioning Works. All rights reserved.'
+      copyright: '© 2026 Company for Air Conditioning Works. All rights reserved.'
     }
   }
 };

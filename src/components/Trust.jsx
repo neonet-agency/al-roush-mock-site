@@ -15,7 +15,7 @@ const Trust = () => {
               <rect x="2" y="2" width="96" height="36" rx="4" stroke="#00A3E0" strokeWidth="3" fill="white"/>
               <text x="50" y="26" textAnchor="middle" fill="#00A3E0" fontWeight="bold" fontSize="16">CARRIER</text>
             </svg> */}
-            <img src="/carrier-logo.png" alt="Al-Roush Logo" style={{ height: "60px" }}/>
+            <img src="/carrier-logo.png" alt="Logo" style={{ height: "60px" }}/>
           </div>
           <p className="trust-text">{t.authorizedDealer}</p>
         </div>
